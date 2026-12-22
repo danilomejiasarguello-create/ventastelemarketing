@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Danilo Mejías | Asesor Claro Costa Rica</title>
+<meta name="claude:search" content="Página de ventas de un asesor comercial de Claro en Costa Rica. Muestra precios y detalles de fibra óptica, postpago, combos e internet residencial, con botones para cotizar por WhatsApp. Diseño rojo, blanco y negro.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f6;--card:#fff;--tx:#19191b;--mu:#5c5c63;--red:#d9141c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121214;--card:#1e1e22;--tx:#f3f3f5;--mu:#b4b4bc;--red:#ff4b52}}
+:root[data-theme=dark]{--bg:#121214;--card:#1e1e22;--tx:#f3f3f5;--mu:#b4b4bc;--red:#ff4b52}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
+header,footer{text-align:center;padding:48px 20px;color:#fff}
+header{background:#d9141c}footer{background:#19191b}
+h1{font-size:clamp(2rem,7vw,3.6rem);font-weight:800;line-height:1.1;margin:12px 0}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:16px}
+nav a{color:var(--tx);background:var(--card);padding:8px 16px;border-radius:99px;text-decoration:none;font-weight:600}
+section{max-width:1080px;margin:auto;padding:32px 16px}
+h2{font-size:1.7rem;font-weight:800}section>p{color:var(--mu);margin-bottom:18px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.c{background:var(--card);border-radius:18px;padding:22px;display:flex;flex-direction:column;border-top:5px solid var(--red)}
+h3{font-size:1.15rem}.p{color:var(--red);font-size:2rem;font-weight:800}
+ul{padding-left:18px;margin:10px 0 18px;color:var(--mu);font-size:.92rem}
+.b{display:inline-block;background:#128c4a;color:#fff;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:99px;text-align:center}
+.c .b{margin-top:auto}
+small{display:block;margin-top:16px;opacity:.8}
+</style>
+</head>
+<body>
+<header>
+<p>Asesor Comercial Autorizado · Costa Rica</p>
+<h1>Conectate mejor,<br>en casa y en la calle</h1>
+<p>Soy Danilo Mejías y te ayudo a escoger tu plan Claro.</p><br>
+<a class="b" data-m="Hola Danilo, quiero información" target="_blank" rel="noopener">Escribime al 7060-2324</a>
+</header>
+<nav><a href="#fibra">Fibra</a><a href="#postpago">Postpago</a><a href="#combos">Combos</a><a href="#residencial">Residencial</a><a href="#contratar">Cómo contratar</a></nav>
+<main id="m"></main>
+<section id="contratar"><h2>Cómo contratar</h2>
+<div class="g">
+<div class="c"><h3>1. Escribime</h3><p>Contame qué servicio te interesa y en qué zona estás.</p></div>
+<div class="c"><h3>2. Revisamos</h3><p>Verificamos cobertura, disponibilidad y requisitos.</p></div>
+<div class="c"><h3>3. Elegís</h3><p>Te explico precio y condiciones antes de que decidás.</p></div>
+</div></section>
+<footer>
+<h2>¿Listo para cotizar?</h2><br>
+<a class="b" data-m="Hola Danilo, quiero cotizar" target="_blank" rel="noopener">WhatsApp 7060-2324</a>
+<small>Precios mensuales con impuestos, de diciembre 2026. Sujetos a cambios, cobertura, disponibilidad y condiciones vigentes. Página de un asesor comercial; no es el sitio oficial de Claro.</small>
+</footer>
+<script>
+const red='Redes ilimitadas*: TikTok, Twitch, Instagram, Facebook, X, WhatsApp, Waze y YouTube',
+mus='Spotify, Apple Music y Deezer sin límite',am='Internet, llamadas y SMS en 18 países de América',
+lin=(g,min)=>[g,'YouTube ilimitado',red,mus,'Minutos y SMS ilimitados a contactos Claro',am,min+' a CR, EE. UU., Canadá y Centroamérica'],
+sim=s=>['Descarga y carga de '+s+' Mbps','Atresplayer, Claro video y Universal+'],
+d10='Con 10% de descuento',com=(f,g,...x)=>['Fibra simétrica de '+f+' Mbps',g+' GB de internet móvil',...x],
+res=(g,v)=>['Hasta '+v+' Mbps','Límite de descarga: '+g+' GB','Módem WiFi y Claro video','Modalidad: subsidio o compra al contado'];
+const S=[
+['fibra','Fibra óptica','Internet para tu hogar.',[
+['150 Mbps','20.860',sim(150)],['300 Mbps','22.285',sim(300)],['500 Mbps','23.810',[...sim(500),d10]],['600 Mbps','27.385',[...sim(600),d10]],
+['1 Gbps','42.380',['Descarga 1 Gbps, carga 500 Mbps','Atresplayer, Claro video y Universal+','Con 15% de descuento']]]],
+['postpago','Planes postpago','Los gigas incluyen promoción por 24 meses. *Consultá las condiciones de las redes.',[
+['Conexión 1 · 36 GB','12.085',['12 GB + 24 GB promo','YouTube ilimitado',red.replace('Redes ilimitadas','Redes sociales'),'Minutos y SMS ilimitados a Claro','América sin fronteras: 18 países','200 min internacionales a CR, EE. UU., Canadá y Centroamérica']],
+['Conexión 2 · 48 GB','16.147',lin('16 GB + 32 GB promo','300 min')],['Conexión 3 · 66 GB','21.224',lin('22 GB + 44 GB promo','600 min')],
+['Conexión 4 · 84 GB','28.129',lin('28 GB + 56 GB promo','700 min')],['Conexión 5 · 114 GB','36.659',lin('38 GB + 76 GB promo','1.500 min')],
+['Conexión 6 · Ilimitado','45.900',lin('Internet móvil ilimitado','Minutos ilimitados a todas las redes')]]],
+['combos','Combos','Fibra, celular y televisión. Incluyen 10% de descuento, salvo el de 15% indicado. Servicios de entretenimiento según el plan.',[
+['400 Mbps + Conexión 1','25.645',com(400,40)],['400 Mbps + Conexión 2','28.390',com(400,55)],['800 Mbps + Conexión 1','31.045',com(800,40)],['400 Mbps + Conexión 3','32.967',com(400,70)],['800 Mbps + Conexión 2','35.535',com(800,55)],
+['400 + Ultra HD + Conexión 1','32.795',com(400,40,'TV Ultra HD','Mismo precio con o sin telefonía fija')],
+['400 + Ultra HD Plus + Conexión 1','34.578',com(400,40,'TV Ultra HD Plus','Con telefonía fija: ₡34.607')],
+['400 + Ultra HD + Conexión 2','39.185',com(400,55,'TV Ultra HD','Mismo precio con o sin telefonía fija')],
+['400 + Ultra HD + Conexión 2 Plus','39.184',com(400,55,'TV Ultra HD')],
+['800 + Ultra HD + Conexión 1 + Fija','40.470',com(800,40,'TV Ultra HD y telefonía fija','Con 15% de descuento')]]],
+['residencial','Internet residencial','Planes con límite de descarga.',[
+['80 GB','17.300',res(80,10)],['120 GB','18.925',res(120,10)],['150 GB','21.470',res(150,10)],['180 GB','25.150',res(180,8)]]]];
+document.getElementById('m').innerHTML=S.map(([id,t,s,l])=>`<section id="${id}"><h2>${t}</h2><p>${s}</p><div class="g">${l.map(([n,p,f])=>`<div class="c"><h3>${n}</h3><div class="p">₡${p}</div>por mes<ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="b" target="_blank" rel="noopener" data-m="Hola Danilo, me interesa ${t}: ${n} (₡${p})">Me interesa</a></div>`).join('')}</div></section>`).join('');
+document.querySelectorAll('[data-m]').forEach(a=>a.href='https://wa.me/50670602324?text='+encodeURIComponent(a.dataset.m));
+</script>
+</body>
+</html>
